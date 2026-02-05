@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat Application</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="https://cdn.socket.io/4.5.4/socket.io.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+        <h1>BusyBees</h1>
+        <img src="{{ url_for('static', filename='busyBee.png') }}" alt="Busy Bee" class="beeLogo">
+        </div>
+        <h2 class="subheader">Chat Online!</h2>
+
+        <div id="status">Status: Disconnected</div>
+
+        <div id="nickname-section">
+            <label>Enter your nickname:</label>
+            <input type="text" id="nickname-input" placeholder="Your nickname">
+            <button id="nickname-submit">Join Chat</button>
+        </div>
+
+        <div id="chat-section" style="display: none;">
+            <div id="chat-messages"></div>
+            
+            <div id="input-section">
+                <div id="userCounter">Users Online: 0</div>
+                <input type="text" id="message-input" placeholder="Type your message...">
+                <button id="send-button">Send</button>
+            </div>
+        </div>
+    </div>
+    <audio id="notification" src="{{ url_for('static', filename='messageNotif.wav') }}" preload="auto"></audio>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

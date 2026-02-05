@@ -1,0 +1,161 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* General page styling */
+body {
+  font-family: 'DM Sans', 'Arial', sans-serif;
+  background-color: #fff8e1;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding-left: 20px;
+}
+
+.beeLogo {
+  width: 70px;
+  height: auto;
+}
+
+.subheader {
+  margin-top: -12px;
+  font-size: 15px;
+  padding-left: 20px;
+  padding-bottom: 10px;
+}
+
+.container {
+  width: 100%;
+  max-width: 90vw;
+  background: #fffbe6; 
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+#status {
+  padding: 10px 20px;
+  font-weight: bold;
+  background-color: #ffeb3b; 
+  color: #333;
+  text-align: center;
+}
+
+#status.connected {
+  background-color: #ffeb3b;
+}
+
+#status.disconnected {
+  background-color: #f44336;
+  color: #fff;
+}
+
+#nickname-section {
+  padding: 20px;
+  max-width: 400px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+
+}
+
+#nickname-input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 2px solid #ffc107;
+}
+
+#nickname-submit {
+  padding: 10px 20px;
+  background-color: #ffca28;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#nickname-submit:hover {
+  background-color: #ffc107;
+}
+
+#chat-messages {
+  flex: 1;
+  flex-direction: column-reverse; /*shows newer messages first*/
+  padding: 20px;
+  overflow-y: auto;
+  background: #fff8e1;
+}
+
+/* Individual message bubbles */
+.message {
+    display: block;     
+    width: fit-content;  
+    margin-bottom: 12px;
+    padding: 8px 12px;
+    border-radius: 12px;
+    background-color: #ffe082;
+    color: #333;
+    word-wrap: break-word;
+}
+
+
+/* System messages (user joined/left) */
+.message.system {
+  background-color: #ffc107;
+  color: #5d4037;
+  font-style: italic;
+  text-align: center;
+}
+
+/* Timestamp inside messages */
+.timestamp {
+  font-size: 0.75rem;
+  color: #666;
+  margin-right: 6px;
+}
+
+/* message inputs*/
+#input-section {
+    width: 100%;
+    padding: 15px;
+    background-color: #fff3e0;
+    
+    display: flex;
+    justify-content: center;      
+    gap: 10px;
+}
+
+#message-input {
+    width: 80%;                 
+    padding: 12px;
+    border-radius: 8px;
+    border: 2px solid #ffc107;
+}
+
+#send-button {
+    padding: 12px 24px;
+    background-color: #ffca28;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#send-button:hover {
+    background-color: #ffc107;
+}
